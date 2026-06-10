@@ -50,3 +50,4 @@ database.sql     - Schema
 
 - Session path requires `application/cache/` to be writable
 - CSRF protection is disabled (`$config['csrf_protection'] = FALSE`)
+- **No default credentials provided** — users must create an account using the Register page
